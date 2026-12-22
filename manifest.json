@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Youtube-Watchlater-Trashbin",
+  "version": "1.0.0",
+  "description": "Trashbin Icon to remove videos from watchlater list much faster than the default youtube interface.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "browser_specific_settings":{
+    "gecko": {
+      "id": "yt-trash@conrad1406"
+    }
+  }
+}
